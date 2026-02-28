@@ -1,0 +1,212 @@
+:root {
+    --bege-claro: #f5e6c8;
+    --bege-medio: #e4d3b1;
+    --marrom: #4a3b2a;
+    --preto: #111;
+    --branco: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bege-claro);
+    color: var(--marrom);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    background: var(--bege-medio);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--marrom);
+    font-weight: bold;
+}
+
+.hero {
+    padding: 6rem 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.section {
+    padding: 5rem 0;
+}
+
+.sobre {
+    margin-top: -5rem;
+}
+
+.alt {
+    background: var(--bege-medio);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.card {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.member {
+    text-align: center;
+}
+
+.photo {
+    width: 120px;
+    height: 120px;
+    background: var(--bege-medio);
+    border-radius: 50%;
+    margin: auto;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.9rem 1.6rem;
+    background: var(--marrom);
+    color: var(--branco);
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+    margin-top: 3rem;
+}
+
+.btn:hover {
+    background: var(--preto);
+}
+
+.btn-insta {
+    display: inline-block;
+    padding: 0.9rem 1.6rem;
+    background: var(--marrom);
+    color: var(--branco);
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-insta:hover {
+    background: var(--preto);
+}
+
+.vote-section {
+    padding: 6rem 0;
+    text-align: center;
+    background: var(--bege-claro);
+}
+
+.vote-content h2 {
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+}
+
+.vote-logo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--marrom);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.contact-box {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.phones {
+    margin-top: 2rem;
+}
+
+.footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: var(--marrom);
+    color: var(--branco);
+}
+
+/* Fade Animation */
+
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsivo */
+
+/* Responsivo */
+
+@media (max-width: 768px) {
+
+    /* Esconde o menu */
+    .nav nav {
+        display: none;
+    }
+
+    /* Centraliza apenas a logo */
+    .nav {
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+}
